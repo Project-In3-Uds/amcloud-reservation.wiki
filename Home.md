@@ -25,10 +25,7 @@ amcloud-reservation/
 │   │   │   ├── model/
 │   │   │   │   └── Reservation.java
 │   │   │   ├── repository/
-│   │   │   │   └── ReservationRepository.java
-│   │   │   
-│   │   │   │   
-│   │   │   │   
+│   │   │   │   └── ReservationRepository.java  
 │   │   │   ├── service/
 │   │   │   │   └── ReservationService.java
 │   │   │   └── ReservationApplication.java
@@ -80,16 +77,6 @@ cd backend
 mvn clean install
 mvn spring-boot:run
 ```
-
-
-### 3. Docker (optionnel)
-
-Pour lancer toute la stack (backend + frontend) via Docker Compose :
-
-```bash
-docker-compose up --build
-```
-
 ---
 
 ##  Recommandations
