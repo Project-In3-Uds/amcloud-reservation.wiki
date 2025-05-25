@@ -2,11 +2,11 @@
 
 Bienvenue sur le dépôt **amcloud-reservation** de la plateforme amcloud-platform.
 
-Cette page d’accueil présente la structure complète du projet prenant en compte le backend (Spring Boot) et le frontend (ex : React, Angular…), avec une vue claire pour faciliter la prise en main et la contribution.
+Cette page d’accueil présente la structure complète du projet prenant en compte le backend (Spring Boot) et le frontend, avec une vue claire pour faciliter la prise en main et la contribution.
 
 ---
 
-## 📦 Structure du projet
+## Structure du projet
 
 ```
 amcloud-reservation/
@@ -53,7 +53,7 @@ amcloud-reservation/
 
 ---
 
-## 🖥️ Description des dossiers
+##  Description des dossiers
 
 - **backend/**  
   Application Spring Boot (gestion des réservations, API REST, sécurité JWT, accès BD, configuration…).
@@ -74,11 +74,11 @@ amcloud-reservation/
 
 ---
 
-## 🚀 Guide de démarrage rapide
+##  Guide de démarrage rapide
 
 ### 1. Prérequis
 
-- Java 17, Maven, Docker, Node.js et npm (pour le frontend)
+- Java 17, Maven, Docker, Node.js 
 
 ### 2. Backend
 
@@ -89,13 +89,6 @@ cd backend
 ```
 
 ### 3. Frontend
-
-```bash
-cd frontend
-npm install
-npm start
-```
-
 ### 4. Docker (optionnel)
 
 Pour lancer toute la stack (backend + frontend) via Docker Compose :
@@ -106,7 +99,7 @@ docker-compose up --build
 
 ---
 
-## ✨ Recommandations
+##  Recommandations
 
 - Documentez toute modification dans le README de chaque dossier.
 - Synchronisez les modèles et endpoints entre backend et frontend.
@@ -115,12 +108,11 @@ docker-compose up --build
 
 ---
 
-## 📚 Ressources complémentaires
+##  Ressources complémentaires
 
 - [[Backend]]
-- [[Frontend]]
-- [[Guide de Démarrage Rapide – Plateforme]](https://github.com/Project-In3-Uds/amcloud-platform/wiki/Guide-de-D%C3%A9marrage-Rapide)
-- [[Architecture Générale – Plateforme]](https://github.com/Project-In3-Uds/amcloud-platform/wiki/Architecture-G%C3%A9n%C3%A9rale)
+- [Guide de Démarrage Rapide – Plateforme](https://github.com/Project-In3-Uds/amcloud-platform/wiki/Guide-de-D%C3%A9marrage-Rapide)
+- [Architecture Générale – Plateforme](https://github.com/Project-In3-Uds/amcloud-platform/wiki/Architecture-G%C3%A9n%C3%A9rale)
 
 ---
 
