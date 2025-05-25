@@ -1,10 +1,12 @@
-# Structure du projet amcloud-reservation — Backend & Frontend
+# amcloud-reservation
 
-Cette page décrit la structure proposée pour le service `amcloud-reservation`, adaptée à l’arrivée d’un dossier et fichier(s) pour le **frontend** en plus du backend existant.
+Bienvenue sur le dépôt **amcloud-reservation** de la plateforme amcloud-platform.
+
+Cette page d’accueil présente la structure complète du projet prenant en compte le backend (Spring Boot) et le frontend (ex : React, Angular…), avec une vue claire pour faciliter la prise en main et la contribution.
 
 ---
 
-## Structure recommandée
+## 📦 Structure du projet
 
 ```
 amcloud-reservation/
@@ -14,12 +16,21 @@ amcloud-reservation/
 │   ├── src/
 │   │   ├── main/java/cm/amcloud/platform/reservation/
 │   │   │   ├── config/
+│   │   │   │   ├── ReservationConfig.java
+│   │   │   │   └── SecurityConfig.java
 │   │   │   ├── controller/
+│   │   │   │   └── ReservationController.java
 │   │   │   ├── dto/
+│   │   │   │   └── ReservationDTO.java
 │   │   │   ├── model/
+│   │   │   │   └── Reservation.java
 │   │   │   ├── repository/
+│   │   │   │   └── ReservationRepository.java
 │   │   │   ├── security/
+│   │   │   │   ├── JwtAuthenticationFilter.java
+│   │   │   │   └── JwtUtil.java
 │   │   │   ├── service/
+│   │   │   │   └── ReservationService.java
 │   │   │   └── ReservationApplication.java
 │   │   └── resources/
 │   │       ├── application.properties
@@ -42,31 +53,75 @@ amcloud-reservation/
 
 ---
 
-## Explications
+## 🖥️ Description des dossiers
 
-- **backend/** : Contient l’intégralité de l’application Spring Boot (code, configuration, tests, etc.).
-- **frontend/** : Nouveau dossier, dédié à l’application web cliente (ex : React, Angular, Vue…)
-  - **package.json** : Dépendances et scripts du projet frontend.
-  - **public/** et **src/** : Structure classique d’un projet frontend moderne.
-- **README.md** (à la racine et/ou dans chaque dossier) : Documentation d’utilisation, d’installation, de spécificités.
+- **backend/**  
+  Application Spring Boot (gestion des réservations, API REST, sécurité JWT, accès BD, configuration…).
+  - **config/** : Configurations globales et de sécurité
+  - **controller/** : Endpoints REST
+  - **dto/** : Objets de transfert de données
+  - **model/** : Entités JPA
+  - **repository/** : Accès base de données
+  - **security/** : Authentification & gestion JWT
+  - **service/** : Logique métier
+  - **resources/** : Fichiers de config, schéma et données
 
----
-
-## Avantages de cette organisation
-
-- **Séparation claire** entre back-end et front-end.
-- Facilité de développement en équipe (backend/frontend).
-- Déploiement indépendant ou conjoint (monorepo).
-- Extensible si de nouveaux modules arrivent (mobile, lib partagée, etc.).
-
----
-
-## Conseils
-
-- Ajoutez un README spécifique dans le dossier `frontend/` pour la documentation technique (installation, build, commandes).
-- Veillez à synchroniser les API entre backend et frontend.
-- Gérez les variables d’environnement frontend dans un fichier `.env` propre au dossier `frontend/` si besoin.
+- **frontend/**  
+  Application web cliente (ex : React, Angular, Vue…) permettant d’interagir avec l’API de réservation.
+  - **src/** : Code source de l’application
+  - **public/** : Fichiers statiques
+  - **package.json** : Dépendances et scripts du frontend
 
 ---
 
-_N’hésitez pas à adapter cette structure selon les frameworks ou besoins spécifiques de votre équipe._
+## 🚀 Guide de démarrage rapide
+
+### 1. Prérequis
+
+- Java 17, Maven, Docker, Node.js et npm (pour le frontend)
+
+### 2. Backend
+
+```bash
+cd backend
+./mvnw clean install
+./mvnw spring-boot:run
+```
+
+### 3. Frontend
+
+```bash
+cd frontend
+npm install
+npm start
+```
+
+### 4. Docker (optionnel)
+
+Pour lancer toute la stack (backend + frontend) via Docker Compose :
+
+```bash
+docker-compose up --build
+```
+
+---
+
+## ✨ Recommandations
+
+- Documentez toute modification dans le README de chaque dossier.
+- Synchronisez les modèles et endpoints entre backend et frontend.
+- Utilisez des variables d’environnement pour chaque partie (voir les fichiers `.env`).
+- Maintenez une séparation claire du code pour faciliter les évolutions.
+
+---
+
+## 📚 Ressources complémentaires
+
+- [Documentation Backend](./backend/README.md)
+- [Documentation Frontend](./frontend/README.md)
+- [Guide de Démarrage Rapide – Plateforme](../docs/Guide%20de%20D%C3%A9marrage%20Rapide.md)
+- [Architecture Générale – Plateforme](../docs/Architecture%20G%C3%A9n%C3%A9rale.md)
+
+---
+
+_N’hésitez pas à adapter cette structure ou enrichir la documentation selon vos besoins spécifiques._
