@@ -26,9 +26,9 @@ amcloud-reservation/
 │   │   │   │   └── Reservation.java
 │   │   │   ├── repository/
 │   │   │   │   └── ReservationRepository.java
-│   │   │   ├── security/
-│   │   │   │   ├── JwtAuthenticationFilter.java
-│   │   │   │   └── JwtUtil.java
+│   │   │   
+│   │   │   │   
+│   │   │   │   
 │   │   │   ├── service/
 │   │   │   │   └── ReservationService.java
 │   │   │   └── ReservationApplication.java
