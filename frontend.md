@@ -114,7 +114,7 @@ Le build final sera généré dans le dossier `build/`, prêt à être servi par
 ## 10. Pour aller plus loin
 
 - [[README principal du projet]](../README.md)
-- [[Documentation Backend]](../backend/README.md)
+- [[Backend]]
 
 ---
 
