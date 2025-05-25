@@ -77,7 +77,7 @@ docker build -t amcloud-reservation-backend .
 
 - [[Backend]]
 - [[Guide rapide frontend]]
-- [[Guide global plateforme]](../../docs/Guide%20de%20D%C3%A9marrage%20Rapide.md)
+- [[Guide global plateforme]](https://github.com/Project-In3-Uds/amcloud-platform/wiki/Guide-de-D%C3%A9marrage-Rapide)
 
 ---
 
