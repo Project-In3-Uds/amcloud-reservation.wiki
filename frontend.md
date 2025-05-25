@@ -115,7 +115,7 @@ Le build final sera généré dans le dossier `build/`, prêt à être servi par
 
 - [[README principal du projet]](../README.md)
 - [[Backend]]
--[[Guide rapide -Frontend]]
+- [[Guide rapide -Frontend]]
 ---
 
 _N’hésitez pas à adapter ce guide si vous utilisez un autre framework (Angular, Vue…) ou selon les spécificités de votre application._
