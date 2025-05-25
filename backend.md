@@ -91,9 +91,9 @@ backend/
 
 ## 📚 Ressources complémentaires
 
-- [Guide de Démarrage Rapide](../README.md)
-- [Documentation Frontend](../frontend/README.md)
-- [Architecture Générale — Plateforme](../../docs/Architecture%20G%C3%A9n%C3%A9rale.md)
+- [[Guide de Démarrage Rapide]]
+- [[Frontend]]
+- [[Architecture Générale — Plateforme]]
 
 ---
 
