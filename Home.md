@@ -117,10 +117,10 @@ docker-compose up --build
 
 ## 📚 Ressources complémentaires
 
-- [Documentation Backend](./backend/README.md)
-- [Documentation Frontend](./frontend/README.md)
-- [Guide de Démarrage Rapide – Plateforme](../docs/Guide%20de%20D%C3%A9marrage%20Rapide.md)
-- [Architecture Générale – Plateforme](../docs/Architecture%20G%C3%A9n%C3%A9rale.md)
+- [[Backend]]
+- [[Frontend]]
+- [[Guide de Démarrage Rapide – Plateforme]]
+- [[Architecture Générale – Plateforme]]
 
 ---
 
