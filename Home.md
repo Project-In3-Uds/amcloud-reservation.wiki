@@ -62,15 +62,8 @@ amcloud-reservation/
   - **dto/** : Objets de transfert de données
   - **model/** : Entités JPA
   - **repository/** : Accès base de données
-  - **security/** : Authentification & gestion JWT
   - **service/** : Logique métier
-  - **resources/** : Fichiers de config, schéma et données
-
-- **frontend/**  
-  Application web cliente (ex : React, Angular, Vue…) permettant d’interagir avec l’API de réservation.
-  - **src/** : Code source de l’application
-  - **public/** : Fichiers statiques
-  - **package.json** : Dépendances et scripts du frontend
+  - **resources/** : Fichiers de config, schéma et donnée
 
 ---
 
@@ -84,12 +77,12 @@ amcloud-reservation/
 
 ```bash
 cd backend
-./mvnw clean install
-./mvnw spring-boot:run
+mvn clean install
+mvn spring-boot:run
 ```
 
-### 3. Frontend
-### 4. Docker (optionnel)
+
+### 3. Docker (optionnel)
 
 Pour lancer toute la stack (backend + frontend) via Docker Compose :
 
