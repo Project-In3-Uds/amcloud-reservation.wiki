@@ -93,7 +93,7 @@ backend/
 
 - [[Guide de Démarrage Rapide]]
 - [[Frontend]]
-- [[Architecture Générale — Plateforme]]
+- [[Architecture Générale — Plateforme]](https://github.com/Project-In3-Uds/amcloud-platform/wiki/Architecture-G%C3%A9n%C3%A9rale)
 
 ---
 
