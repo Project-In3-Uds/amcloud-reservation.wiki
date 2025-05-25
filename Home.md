@@ -119,8 +119,8 @@ docker-compose up --build
 
 - [[Backend]]
 - [[Frontend]]
-- [[Guide de Démarrage Rapide – Plateforme]]
-- [[Architecture Générale – Plateforme]]
+- [[Guide de Démarrage Rapide – Plateforme]](https://github.com/Project-In3-Uds/amcloud-platform/wiki/Guide-de-D%C3%A9marrage-Rapide)
+- [[Architecture Générale – Plateforme]](https://github.com/Project-In3-Uds/amcloud-platform/wiki/Architecture-G%C3%A9n%C3%A9rale)
 
 ---
 
